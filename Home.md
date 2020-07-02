@@ -1,1 +1,1 @@
-Welcome to the baemin-web wiki!
+배민 웹 위키에 오신 걸 환영합니다!
